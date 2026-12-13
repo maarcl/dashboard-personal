@@ -1,6 +1,6 @@
 /* Service worker: guarda la app dentro del iPhone para que abra al instante
    y funcione sin conexión. Los precios se piden siempre a internet primero. */
-const VERSION = "dashboard-v1";   // súbelo (v2, v3…) cada vez que cambies la app
+const VERSION = "dashboard-v2";   // súbelo (v2, v3…) cada vez que cambies la app
 const ARCHIVOS = [
   "./", "index.html", "estilos.css", "app.js", "manifest.webmanifest",
   "iconos/icono-180.png", "iconos/icono-192.png",

@@ -57,6 +57,8 @@ function fmt(n, decimales = 0) {
   const conMiles = ent.replace(/\B(?=(\d{3})+(?!\d))/g, ".");
   return signo + conMiles + (dec ? "," + dec : "");
 }
+// En las metas, si el número no es entero se muestra con un decimal (0,8 y no 1)
+const fmtMeta = (n) => fmt(n, Number.isInteger(n) ? 0 : 1);
 const fmtSigno = (n, dec = 0) => (n > 0 ? "+" : "") + fmt(n, dec);
 const leerNumero = (t) => {
   // Acepta "1.234,56", "1234.56" o "1234,56"
@@ -304,7 +306,7 @@ function vistaMetas() {
 
   const filas = datos.metas.map((m) => {
     const p = Math.max(0, Math.min(100, (m.actual / m.objetivo) * 100));
-    const det = m.actual >= m.objetivo ? "Hecho" : `${fmt(m.actual)} / ${fmt(m.objetivo)}${m.unidad ? " " + esc(m.unidad) : ""}`;
+    const det = m.actual >= m.objetivo ? "Hecho" : `${fmtMeta(m.actual)} / ${fmtMeta(m.objetivo)}${m.unidad ? " " + esc(m.unidad) : ""}`;
     return `<button type="button" ${entCls("meta")} data-editar-meta="${m.id}">
       <span class="fila-titulo" style="width:100%"><span style="font-size:15px">${esc(m.nombre)}</span><span class="num sub" style="font-size:13px">${det}</span></span>
       <span class="pista" style="display:block;width:100%"><div class="barra-llena" style="width:${p}%"></div></span>
