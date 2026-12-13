@@ -1,0 +1,6 @@
+# Un código de Yahoo Finanzas por línea. La tarea diaria descarga el precio de cada uno.
+VWCE.DE
+VUAA.MI
+IS3N.DE
+EXUS.DE
+IUSN.DE

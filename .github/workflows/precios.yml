@@ -1,0 +1,24 @@
+# Tarea automática: cada mañana de lunes a sábado descarga los precios
+# y guarda precios.json en el repositorio. GitHub Pages lo publica solo.
+name: Actualizar precios
+on:
+  schedule:
+    - cron: "15 6 * * 1-6"   # 6:15 UTC = 7:15 en Madrid (8:15 en verano)
+  workflow_dispatch: {}       # botón "Run workflow" para lanzarlo a mano
+permissions:
+  contents: write
+jobs:
+  precios:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/precios.py
+      - name: Guardar si ha cambiado
+        run: |
+          git config user.name "precios-bot"
+          git config user.email "precios-bot@users.noreply.github.com"
+          git add precios.json
+          git diff --cached --quiet || (git commit -m "Precios $(date -u +%F)" && git push)
