@@ -1,32 +1,32 @@
 {
- "actualizado": "2026-12-23T13:51+00:00",
+ "actualizado": "2026-12-24T13:56+00:00",
  "precios": {
   "VWCE.DE": {
-   "precio": 170.24,
+   "precio": 170.36,
    "anterior": 169.22,
    "moneda": "EUR",
    "nombre": "Vanguard FTSE All-World UCITS ETF USD Accumulation"
   },
   "VUAA.MI": {
-   "precio": 133.17,
+   "precio": 133.18,
    "anterior": 132.26,
    "moneda": "EUR",
    "nombre": "Vanguard S&P 500 UCITS ETF USD Accumulation"
   },
   "IS3N.DE": {
-   "precio": 44.034,
+   "precio": 44.179,
    "anterior": 44.034,
    "moneda": "EUR",
    "nombre": "iShares Core MSCI EM IMI UCITS ETF USD (Acc)"
   },
   "EXUS.DE": {
-   "precio": 40.835,
+   "precio": 40.855,
    "anterior": 40.535,
    "moneda": "EUR",
    "nombre": "Xtrackers MSCI World ex USA UCITS ETF 1C USD"
   },
   "IUSN.DE": {
-   "precio": 9.306,
+   "precio": 9.293,
    "anterior": 9.249,
    "moneda": "EUR",
    "nombre": "iShares MSCI World Small Cap UCITS ETF USD (Acc)"
